@@ -31,7 +31,7 @@ export default function About() {
             <div className="relative w-72 h-72 md:w-96 md:h-96">
               <div className="absolute inset-0 bg-brown/20 rounded-3xl transform rotate-6" />
               <img 
-                src="/WhatsApp Image 2026-05-20 at 4.36.24 PM.jpeg" 
+                src="/IMG-20250529-WA0003.jpg" 
                 alt="Profile" 
                 className="absolute inset-0 w-full h-full object-cover rounded-3xl"
               />
