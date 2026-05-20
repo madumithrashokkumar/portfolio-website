@@ -25,28 +25,13 @@ export default function About() {
               With a keen eye for detail and a love for clean, elegant design, I help brands 
               communicate their story through compelling visuals and intuitive interfaces.
             </p>
-            
-            <div className="flex gap-6 mt-8">
-              <div className="text-center">
-                <span className="block text-3xl font-bold text-brown">2+</span>
-                <span className="text-black/60 text-sm">Years Experience</span>
-              </div>
-              <div className="text-center">
-                <span className="block text-3xl font-bold text-brown">50+</span>
-                <span className="text-black/60 text-sm">Projects Completed</span>
-              </div>
-              <div className="text-center">
-                <span className="block text-3xl font-bold text-brown">30+</span>
-                <span className="text-black/60 text-sm">Happy Clients</span>
-              </div>
-            </div>
           </div>
 
           <div className="order-1 md:order-2 flex justify-center">
             <div className="relative w-72 h-72 md:w-96 md:h-96">
               <div className="absolute inset-0 bg-brown/20 rounded-3xl transform rotate-6" />
               <img 
-                src="/IMG-20250317-WA0019.jpg" 
+                src="/WhatsApp Image 2026-05-20 at 4.36.24 PM.jpeg" 
                 alt="Profile" 
                 className="absolute inset-0 w-full h-full object-cover rounded-3xl"
               />
